@@ -1,0 +1,1382 @@
+[
+  {
+    "question": "How do mean, median, and mode summarize a dataset?",
+    "topic": "descriptive statistics",
+    "expected_terms": [
+      "mean",
+      "median",
+      "mode",
+      "range",
+      "variance",
+      "standard deviation",
+      "quartile"
+    ],
+    "reference_answer": "Descriptive statistics describe a dataset using measures of center, such as mean and median, and measures of spread, such as range, variance, and standard deviation."
+  },
+  {
+    "question": "When is the median more useful than the mean?",
+    "topic": "descriptive statistics",
+    "expected_terms": [
+      "mean",
+      "median",
+      "mode",
+      "range",
+      "variance",
+      "standard deviation",
+      "quartile"
+    ],
+    "reference_answer": "Descriptive statistics describe a dataset using measures of center, such as mean and median, and measures of spread, such as range, variance, and standard deviation."
+  },
+  {
+    "question": "What does standard deviation tell us about data spread?",
+    "topic": "descriptive statistics",
+    "expected_terms": [
+      "mean",
+      "median",
+      "mode",
+      "range",
+      "variance",
+      "standard deviation",
+      "quartile"
+    ],
+    "reference_answer": "Descriptive statistics describe a dataset using measures of center, such as mean and median, and measures of spread, such as range, variance, and standard deviation."
+  },
+  {
+    "question": "How is variance related to standard deviation?",
+    "topic": "descriptive statistics",
+    "expected_terms": [
+      "mean",
+      "median",
+      "mode",
+      "range",
+      "variance",
+      "standard deviation",
+      "quartile"
+    ],
+    "reference_answer": "Descriptive statistics describe a dataset using measures of center, such as mean and median, and measures of spread, such as range, variance, and standard deviation."
+  },
+  {
+    "question": "How can an outlier affect the mean?",
+    "topic": "descriptive statistics",
+    "expected_terms": [
+      "mean",
+      "median",
+      "mode",
+      "range",
+      "variance",
+      "standard deviation",
+      "quartile"
+    ],
+    "reference_answer": "Descriptive statistics describe a dataset using measures of center, such as mean and median, and measures of spread, such as range, variance, and standard deviation."
+  },
+  {
+    "question": "What is the difference between a parameter and a statistic?",
+    "topic": "descriptive statistics",
+    "expected_terms": [
+      "mean",
+      "median",
+      "mode",
+      "range",
+      "variance",
+      "standard deviation",
+      "quartile"
+    ],
+    "reference_answer": "Descriptive statistics describe a dataset using measures of center, such as mean and median, and measures of spread, such as range, variance, and standard deviation."
+  },
+  {
+    "question": "How do range and interquartile range describe spread?",
+    "topic": "descriptive statistics",
+    "expected_terms": [
+      "mean",
+      "median",
+      "mode",
+      "range",
+      "variance",
+      "standard deviation",
+      "quartile"
+    ],
+    "reference_answer": "Descriptive statistics describe a dataset using measures of center, such as mean and median, and measures of spread, such as range, variance, and standard deviation."
+  },
+  {
+    "question": "What does a skewed distribution tell us about center?",
+    "topic": "descriptive statistics",
+    "expected_terms": [
+      "mean",
+      "median",
+      "mode",
+      "range",
+      "variance",
+      "standard deviation",
+      "quartile"
+    ],
+    "reference_answer": "Descriptive statistics describe a dataset using measures of center, such as mean and median, and measures of spread, such as range, variance, and standard deviation."
+  },
+  {
+    "question": "How do quartiles divide ordered observations?",
+    "topic": "descriptive statistics",
+    "expected_terms": [
+      "mean",
+      "median",
+      "mode",
+      "range",
+      "variance",
+      "standard deviation",
+      "quartile"
+    ],
+    "reference_answer": "Descriptive statistics describe a dataset using measures of center, such as mean and median, and measures of spread, such as range, variance, and standard deviation."
+  },
+  {
+    "question": "Why should center and spread be reported together?",
+    "topic": "descriptive statistics",
+    "expected_terms": [
+      "mean",
+      "median",
+      "mode",
+      "range",
+      "variance",
+      "standard deviation",
+      "quartile"
+    ],
+    "reference_answer": "Descriptive statistics describe a dataset using measures of center, such as mean and median, and measures of spread, such as range, variance, and standard deviation."
+  },
+  {
+    "question": "What does probability measure?",
+    "topic": "probability",
+    "expected_terms": [
+      "probability",
+      "event",
+      "independent",
+      "conditional",
+      "complement",
+      "addition rule",
+      "multiplication rule"
+    ],
+    "reference_answer": "Probability measures how likely an event is on a scale from zero to one. Complement, addition, multiplication, and conditional probability rules help calculate event probabilities."
+  },
+  {
+    "question": "How is the complement of an event calculated?",
+    "topic": "probability",
+    "expected_terms": [
+      "probability",
+      "event",
+      "independent",
+      "conditional",
+      "complement",
+      "addition rule",
+      "multiplication rule"
+    ],
+    "reference_answer": "Probability measures how likely an event is on a scale from zero to one. Complement, addition, multiplication, and conditional probability rules help calculate event probabilities."
+  },
+  {
+    "question": "What does it mean for two events to be independent?",
+    "topic": "probability",
+    "expected_terms": [
+      "probability",
+      "event",
+      "independent",
+      "conditional",
+      "complement",
+      "addition rule",
+      "multiplication rule"
+    ],
+    "reference_answer": "Probability measures how likely an event is on a scale from zero to one. Complement, addition, multiplication, and conditional probability rules help calculate event probabilities."
+  },
+  {
+    "question": "How do mutually exclusive events differ from independent events?",
+    "topic": "probability",
+    "expected_terms": [
+      "probability",
+      "event",
+      "independent",
+      "conditional",
+      "complement",
+      "addition rule",
+      "multiplication rule"
+    ],
+    "reference_answer": "Probability measures how likely an event is on a scale from zero to one. Complement, addition, multiplication, and conditional probability rules help calculate event probabilities."
+  },
+  {
+    "question": "How is conditional probability interpreted?",
+    "topic": "probability",
+    "expected_terms": [
+      "probability",
+      "event",
+      "independent",
+      "conditional",
+      "complement",
+      "addition rule",
+      "multiplication rule"
+    ],
+    "reference_answer": "Probability measures how likely an event is on a scale from zero to one. Complement, addition, multiplication, and conditional probability rules help calculate event probabilities."
+  },
+  {
+    "question": "When can the multiplication rule be used?",
+    "topic": "probability",
+    "expected_terms": [
+      "probability",
+      "event",
+      "independent",
+      "conditional",
+      "complement",
+      "addition rule",
+      "multiplication rule"
+    ],
+    "reference_answer": "Probability measures how likely an event is on a scale from zero to one. Complement, addition, multiplication, and conditional probability rules help calculate event probabilities."
+  },
+  {
+    "question": "What is the addition rule for probabilities?",
+    "topic": "probability",
+    "expected_terms": [
+      "probability",
+      "event",
+      "independent",
+      "conditional",
+      "complement",
+      "addition rule",
+      "multiplication rule"
+    ],
+    "reference_answer": "Probability measures how likely an event is on a scale from zero to one. Complement, addition, multiplication, and conditional probability rules help calculate event probabilities."
+  },
+  {
+    "question": "How can a tree diagram organize a probability problem?",
+    "topic": "probability",
+    "expected_terms": [
+      "probability",
+      "event",
+      "independent",
+      "conditional",
+      "complement",
+      "addition rule",
+      "multiplication rule"
+    ],
+    "reference_answer": "Probability measures how likely an event is on a scale from zero to one. Complement, addition, multiplication, and conditional probability rules help calculate event probabilities."
+  },
+  {
+    "question": "What is the difference between an outcome and an event?",
+    "topic": "probability",
+    "expected_terms": [
+      "probability",
+      "event",
+      "independent",
+      "conditional",
+      "complement",
+      "addition rule",
+      "multiplication rule"
+    ],
+    "reference_answer": "Probability measures how likely an event is on a scale from zero to one. Complement, addition, multiplication, and conditional probability rules help calculate event probabilities."
+  },
+  {
+    "question": "Why must a probability lie between zero and one?",
+    "topic": "probability",
+    "expected_terms": [
+      "probability",
+      "event",
+      "independent",
+      "conditional",
+      "complement",
+      "addition rule",
+      "multiplication rule"
+    ],
+    "reference_answer": "Probability measures how likely an event is on a scale from zero to one. Complement, addition, multiplication, and conditional probability rules help calculate event probabilities."
+  },
+  {
+    "question": "How does a sample differ from a population?",
+    "topic": "sampling and study design",
+    "expected_terms": [
+      "sample",
+      "population",
+      "random",
+      "bias",
+      "sampling",
+      "stratified",
+      "cluster"
+    ],
+    "reference_answer": "A population is the full group of interest, while a sample is the subset observed. Random sampling can reduce selection bias and support generalization to the population."
+  },
+  {
+    "question": "Why is random sampling useful?",
+    "topic": "sampling and study design",
+    "expected_terms": [
+      "sample",
+      "population",
+      "random",
+      "bias",
+      "sampling",
+      "stratified",
+      "cluster"
+    ],
+    "reference_answer": "A population is the full group of interest, while a sample is the subset observed. Random sampling can reduce selection bias and support generalization to the population."
+  },
+  {
+    "question": "What is selection bias in a study?",
+    "topic": "sampling and study design",
+    "expected_terms": [
+      "sample",
+      "population",
+      "random",
+      "bias",
+      "sampling",
+      "stratified",
+      "cluster"
+    ],
+    "reference_answer": "A population is the full group of interest, while a sample is the subset observed. Random sampling can reduce selection bias and support generalization to the population."
+  },
+  {
+    "question": "How can a larger sample reduce sampling variability?",
+    "topic": "sampling and study design",
+    "expected_terms": [
+      "sample",
+      "population",
+      "random",
+      "bias",
+      "sampling",
+      "stratified",
+      "cluster"
+    ],
+    "reference_answer": "A population is the full group of interest, while a sample is the subset observed. Random sampling can reduce selection bias and support generalization to the population."
+  },
+  {
+    "question": "What is a simple random sample?",
+    "topic": "sampling and study design",
+    "expected_terms": [
+      "sample",
+      "population",
+      "random",
+      "bias",
+      "sampling",
+      "stratified",
+      "cluster"
+    ],
+    "reference_answer": "A population is the full group of interest, while a sample is the subset observed. Random sampling can reduce selection bias and support generalization to the population."
+  },
+  {
+    "question": "How does stratified sampling work?",
+    "topic": "sampling and study design",
+    "expected_terms": [
+      "sample",
+      "population",
+      "random",
+      "bias",
+      "sampling",
+      "stratified",
+      "cluster"
+    ],
+    "reference_answer": "A population is the full group of interest, while a sample is the subset observed. Random sampling can reduce selection bias and support generalization to the population."
+  },
+  {
+    "question": "What is cluster sampling?",
+    "topic": "sampling and study design",
+    "expected_terms": [
+      "sample",
+      "population",
+      "random",
+      "bias",
+      "sampling",
+      "stratified",
+      "cluster"
+    ],
+    "reference_answer": "A population is the full group of interest, while a sample is the subset observed. Random sampling can reduce selection bias and support generalization to the population."
+  },
+  {
+    "question": "Why does convenience sampling limit conclusions?",
+    "topic": "sampling and study design",
+    "expected_terms": [
+      "sample",
+      "population",
+      "random",
+      "bias",
+      "sampling",
+      "stratified",
+      "cluster"
+    ],
+    "reference_answer": "A population is the full group of interest, while a sample is the subset observed. Random sampling can reduce selection bias and support generalization to the population."
+  },
+  {
+    "question": "How can nonresponse bias affect a survey?",
+    "topic": "sampling and study design",
+    "expected_terms": [
+      "sample",
+      "population",
+      "random",
+      "bias",
+      "sampling",
+      "stratified",
+      "cluster"
+    ],
+    "reference_answer": "A population is the full group of interest, while a sample is the subset observed. Random sampling can reduce selection bias and support generalization to the population."
+  },
+  {
+    "question": "How do observational studies differ from experiments?",
+    "topic": "sampling and study design",
+    "expected_terms": [
+      "sample",
+      "population",
+      "random",
+      "bias",
+      "sampling",
+      "stratified",
+      "cluster"
+    ],
+    "reference_answer": "A population is the full group of interest, while a sample is the subset observed. Random sampling can reduce selection bias and support generalization to the population."
+  },
+  {
+    "question": "What is a probability distribution?",
+    "topic": "probability distributions",
+    "expected_terms": [
+      "distribution",
+      "random variable",
+      "expected value",
+      "variance",
+      "normal",
+      "z-score",
+      "density"
+    ],
+    "reference_answer": "A probability distribution describes the possible values of a random variable and their probabilities. Its center and spread are summarized by expected value and variance or standard deviation."
+  },
+  {
+    "question": "How does a discrete random variable differ from a continuous one?",
+    "topic": "probability distributions",
+    "expected_terms": [
+      "distribution",
+      "random variable",
+      "expected value",
+      "variance",
+      "normal",
+      "z-score",
+      "density"
+    ],
+    "reference_answer": "A probability distribution describes the possible values of a random variable and their probabilities. Its center and spread are summarized by expected value and variance or standard deviation."
+  },
+  {
+    "question": "What does expected value represent?",
+    "topic": "probability distributions",
+    "expected_terms": [
+      "distribution",
+      "random variable",
+      "expected value",
+      "variance",
+      "normal",
+      "z-score",
+      "density"
+    ],
+    "reference_answer": "A probability distribution describes the possible values of a random variable and their probabilities. Its center and spread are summarized by expected value and variance or standard deviation."
+  },
+  {
+    "question": "How is the variance of a random variable interpreted?",
+    "topic": "probability distributions",
+    "expected_terms": [
+      "distribution",
+      "random variable",
+      "expected value",
+      "variance",
+      "normal",
+      "z-score",
+      "density"
+    ],
+    "reference_answer": "A probability distribution describes the possible values of a random variable and their probabilities. Its center and spread are summarized by expected value and variance or standard deviation."
+  },
+  {
+    "question": "What are the main properties of a normal distribution?",
+    "topic": "probability distributions",
+    "expected_terms": [
+      "distribution",
+      "random variable",
+      "expected value",
+      "variance",
+      "normal",
+      "z-score",
+      "density"
+    ],
+    "reference_answer": "A probability distribution describes the possible values of a random variable and their probabilities. Its center and spread are summarized by expected value and variance or standard deviation."
+  },
+  {
+    "question": "What does a z-score measure?",
+    "topic": "probability distributions",
+    "expected_terms": [
+      "distribution",
+      "random variable",
+      "expected value",
+      "variance",
+      "normal",
+      "z-score",
+      "density"
+    ],
+    "reference_answer": "A probability distribution describes the possible values of a random variable and their probabilities. Its center and spread are summarized by expected value and variance or standard deviation."
+  },
+  {
+    "question": "How can the empirical rule describe normal data?",
+    "topic": "probability distributions",
+    "expected_terms": [
+      "distribution",
+      "random variable",
+      "expected value",
+      "variance",
+      "normal",
+      "z-score",
+      "density"
+    ],
+    "reference_answer": "A probability distribution describes the possible values of a random variable and their probabilities. Its center and spread are summarized by expected value and variance or standard deviation."
+  },
+  {
+    "question": "What is the difference between probability mass and density?",
+    "topic": "probability distributions",
+    "expected_terms": [
+      "distribution",
+      "random variable",
+      "expected value",
+      "variance",
+      "normal",
+      "z-score",
+      "density"
+    ],
+    "reference_answer": "A probability distribution describes the possible values of a random variable and their probabilities. Its center and spread are summarized by expected value and variance or standard deviation."
+  },
+  {
+    "question": "When is a uniform distribution appropriate?",
+    "topic": "probability distributions",
+    "expected_terms": [
+      "distribution",
+      "random variable",
+      "expected value",
+      "variance",
+      "normal",
+      "z-score",
+      "density"
+    ],
+    "reference_answer": "A probability distribution describes the possible values of a random variable and their probabilities. Its center and spread are summarized by expected value and variance or standard deviation."
+  },
+  {
+    "question": "How can a probability histogram be interpreted?",
+    "topic": "probability distributions",
+    "expected_terms": [
+      "distribution",
+      "random variable",
+      "expected value",
+      "variance",
+      "normal",
+      "z-score",
+      "density"
+    ],
+    "reference_answer": "A probability distribution describes the possible values of a random variable and their probabilities. Its center and spread are summarized by expected value and variance or standard deviation."
+  },
+  {
+    "question": "What is a confidence interval?",
+    "topic": "confidence intervals",
+    "expected_terms": [
+      "confidence interval",
+      "confidence level",
+      "margin of error",
+      "critical value",
+      "standard error",
+      "estimate"
+    ],
+    "reference_answer": "A confidence interval gives a range of plausible values for a population parameter. Its width depends on the confidence level, variability, sample size, and margin of error."
+  },
+  {
+    "question": "How should a 95 percent confidence level be interpreted?",
+    "topic": "confidence intervals",
+    "expected_terms": [
+      "confidence interval",
+      "confidence level",
+      "margin of error",
+      "critical value",
+      "standard error",
+      "estimate"
+    ],
+    "reference_answer": "A confidence interval gives a range of plausible values for a population parameter. Its width depends on the confidence level, variability, sample size, and margin of error."
+  },
+  {
+    "question": "What is the margin of error?",
+    "topic": "confidence intervals",
+    "expected_terms": [
+      "confidence interval",
+      "confidence level",
+      "margin of error",
+      "critical value",
+      "standard error",
+      "estimate"
+    ],
+    "reference_answer": "A confidence interval gives a range of plausible values for a population parameter. Its width depends on the confidence level, variability, sample size, and margin of error."
+  },
+  {
+    "question": "How does sample size affect interval width?",
+    "topic": "confidence intervals",
+    "expected_terms": [
+      "confidence interval",
+      "confidence level",
+      "margin of error",
+      "critical value",
+      "standard error",
+      "estimate"
+    ],
+    "reference_answer": "A confidence interval gives a range of plausible values for a population parameter. Its width depends on the confidence level, variability, sample size, and margin of error."
+  },
+  {
+    "question": "Why does a higher confidence level produce a wider interval?",
+    "topic": "confidence intervals",
+    "expected_terms": [
+      "confidence interval",
+      "confidence level",
+      "margin of error",
+      "critical value",
+      "standard error",
+      "estimate"
+    ],
+    "reference_answer": "A confidence interval gives a range of plausible values for a population parameter. Its width depends on the confidence level, variability, sample size, and margin of error."
+  },
+  {
+    "question": "What role does a critical value play?",
+    "topic": "confidence intervals",
+    "expected_terms": [
+      "confidence interval",
+      "confidence level",
+      "margin of error",
+      "critical value",
+      "standard error",
+      "estimate"
+    ],
+    "reference_answer": "A confidence interval gives a range of plausible values for a population parameter. Its width depends on the confidence level, variability, sample size, and margin of error."
+  },
+  {
+    "question": "How is standard error used in an interval?",
+    "topic": "confidence intervals",
+    "expected_terms": [
+      "confidence interval",
+      "confidence level",
+      "margin of error",
+      "critical value",
+      "standard error",
+      "estimate"
+    ],
+    "reference_answer": "A confidence interval gives a range of plausible values for a population parameter. Its width depends on the confidence level, variability, sample size, and margin of error."
+  },
+  {
+    "question": "What is the difference between a point estimate and interval estimate?",
+    "topic": "confidence intervals",
+    "expected_terms": [
+      "confidence interval",
+      "confidence level",
+      "margin of error",
+      "critical value",
+      "standard error",
+      "estimate"
+    ],
+    "reference_answer": "A confidence interval gives a range of plausible values for a population parameter. Its width depends on the confidence level, variability, sample size, and margin of error."
+  },
+  {
+    "question": "When is a t interval used instead of a z interval?",
+    "topic": "confidence intervals",
+    "expected_terms": [
+      "confidence interval",
+      "confidence level",
+      "margin of error",
+      "critical value",
+      "standard error",
+      "estimate"
+    ],
+    "reference_answer": "A confidence interval gives a range of plausible values for a population parameter. Its width depends on the confidence level, variability, sample size, and margin of error."
+  },
+  {
+    "question": "What does it mean when two confidence intervals overlap?",
+    "topic": "confidence intervals",
+    "expected_terms": [
+      "confidence interval",
+      "confidence level",
+      "margin of error",
+      "critical value",
+      "standard error",
+      "estimate"
+    ],
+    "reference_answer": "A confidence interval gives a range of plausible values for a population parameter. Its width depends on the confidence level, variability, sample size, and margin of error."
+  },
+  {
+    "question": "What is the null hypothesis?",
+    "topic": "hypothesis testing",
+    "expected_terms": [
+      "null hypothesis",
+      "alternative hypothesis",
+      "p-value",
+      "significance level",
+      "type i error",
+      "type ii error",
+      "test statistic"
+    ],
+    "reference_answer": "Hypothesis testing uses sample evidence to assess a null hypothesis against an alternative. The p-value is compared with a chosen significance level to guide a decision."
+  },
+  {
+    "question": "How does the alternative hypothesis differ from the null?",
+    "topic": "hypothesis testing",
+    "expected_terms": [
+      "null hypothesis",
+      "alternative hypothesis",
+      "p-value",
+      "significance level",
+      "type i error",
+      "type ii error",
+      "test statistic"
+    ],
+    "reference_answer": "Hypothesis testing uses sample evidence to assess a null hypothesis against an alternative. The p-value is compared with a chosen significance level to guide a decision."
+  },
+  {
+    "question": "What does a p-value tell us?",
+    "topic": "hypothesis testing",
+    "expected_terms": [
+      "null hypothesis",
+      "alternative hypothesis",
+      "p-value",
+      "significance level",
+      "type i error",
+      "type ii error",
+      "test statistic"
+    ],
+    "reference_answer": "Hypothesis testing uses sample evidence to assess a null hypothesis against an alternative. The p-value is compared with a chosen significance level to guide a decision."
+  },
+  {
+    "question": "How is a significance level selected?",
+    "topic": "hypothesis testing",
+    "expected_terms": [
+      "null hypothesis",
+      "alternative hypothesis",
+      "p-value",
+      "significance level",
+      "type i error",
+      "type ii error",
+      "test statistic"
+    ],
+    "reference_answer": "Hypothesis testing uses sample evidence to assess a null hypothesis against an alternative. The p-value is compared with a chosen significance level to guide a decision."
+  },
+  {
+    "question": "What is a Type I error?",
+    "topic": "hypothesis testing",
+    "expected_terms": [
+      "null hypothesis",
+      "alternative hypothesis",
+      "p-value",
+      "significance level",
+      "type i error",
+      "type ii error",
+      "test statistic"
+    ],
+    "reference_answer": "Hypothesis testing uses sample evidence to assess a null hypothesis against an alternative. The p-value is compared with a chosen significance level to guide a decision."
+  },
+  {
+    "question": "What is a Type II error?",
+    "topic": "hypothesis testing",
+    "expected_terms": [
+      "null hypothesis",
+      "alternative hypothesis",
+      "p-value",
+      "significance level",
+      "type i error",
+      "type ii error",
+      "test statistic"
+    ],
+    "reference_answer": "Hypothesis testing uses sample evidence to assess a null hypothesis against an alternative. The p-value is compared with a chosen significance level to guide a decision."
+  },
+  {
+    "question": "How does sample size affect statistical significance?",
+    "topic": "hypothesis testing",
+    "expected_terms": [
+      "null hypothesis",
+      "alternative hypothesis",
+      "p-value",
+      "significance level",
+      "type i error",
+      "type ii error",
+      "test statistic"
+    ],
+    "reference_answer": "Hypothesis testing uses sample evidence to assess a null hypothesis against an alternative. The p-value is compared with a chosen significance level to guide a decision."
+  },
+  {
+    "question": "What does it mean to reject the null hypothesis?",
+    "topic": "hypothesis testing",
+    "expected_terms": [
+      "null hypothesis",
+      "alternative hypothesis",
+      "p-value",
+      "significance level",
+      "type i error",
+      "type ii error",
+      "test statistic"
+    ],
+    "reference_answer": "Hypothesis testing uses sample evidence to assess a null hypothesis against an alternative. The p-value is compared with a chosen significance level to guide a decision."
+  },
+  {
+    "question": "How does a test statistic summarize sample evidence?",
+    "topic": "hypothesis testing",
+    "expected_terms": [
+      "null hypothesis",
+      "alternative hypothesis",
+      "p-value",
+      "significance level",
+      "type i error",
+      "type ii error",
+      "test statistic"
+    ],
+    "reference_answer": "Hypothesis testing uses sample evidence to assess a null hypothesis against an alternative. The p-value is compared with a chosen significance level to guide a decision."
+  },
+  {
+    "question": "Why is statistical significance not the same as practical importance?",
+    "topic": "hypothesis testing",
+    "expected_terms": [
+      "null hypothesis",
+      "alternative hypothesis",
+      "p-value",
+      "significance level",
+      "type i error",
+      "type ii error",
+      "test statistic"
+    ],
+    "reference_answer": "Hypothesis testing uses sample evidence to assess a null hypothesis against an alternative. The p-value is compared with a chosen significance level to guide a decision."
+  },
+  {
+    "question": "What does correlation measure?",
+    "topic": "correlation and regression",
+    "expected_terms": [
+      "correlation",
+      "regression",
+      "slope",
+      "intercept",
+      "residual",
+      "r-squared",
+      "association"
+    ],
+    "reference_answer": "Correlation describes the direction and strength of a linear association. Regression models a relationship to predict an outcome, with residuals measuring prediction errors."
+  },
+  {
+    "question": "Why does correlation not imply causation?",
+    "topic": "correlation and regression",
+    "expected_terms": [
+      "correlation",
+      "regression",
+      "slope",
+      "intercept",
+      "residual",
+      "r-squared",
+      "association"
+    ],
+    "reference_answer": "Correlation describes the direction and strength of a linear association. Regression models a relationship to predict an outcome, with residuals measuring prediction errors."
+  },
+  {
+    "question": "How is the slope interpreted in linear regression?",
+    "topic": "correlation and regression",
+    "expected_terms": [
+      "correlation",
+      "regression",
+      "slope",
+      "intercept",
+      "residual",
+      "r-squared",
+      "association"
+    ],
+    "reference_answer": "Correlation describes the direction and strength of a linear association. Regression models a relationship to predict an outcome, with residuals measuring prediction errors."
+  },
+  {
+    "question": "What does the intercept represent?",
+    "topic": "correlation and regression",
+    "expected_terms": [
+      "correlation",
+      "regression",
+      "slope",
+      "intercept",
+      "residual",
+      "r-squared",
+      "association"
+    ],
+    "reference_answer": "Correlation describes the direction and strength of a linear association. Regression models a relationship to predict an outcome, with residuals measuring prediction errors."
+  },
+  {
+    "question": "What is a residual?",
+    "topic": "correlation and regression",
+    "expected_terms": [
+      "correlation",
+      "regression",
+      "slope",
+      "intercept",
+      "residual",
+      "r-squared",
+      "association"
+    ],
+    "reference_answer": "Correlation describes the direction and strength of a linear association. Regression models a relationship to predict an outcome, with residuals measuring prediction errors."
+  },
+  {
+    "question": "How should R-squared be interpreted?",
+    "topic": "correlation and regression",
+    "expected_terms": [
+      "correlation",
+      "regression",
+      "slope",
+      "intercept",
+      "residual",
+      "r-squared",
+      "association"
+    ],
+    "reference_answer": "Correlation describes the direction and strength of a linear association. Regression models a relationship to predict an outcome, with residuals measuring prediction errors."
+  },
+  {
+    "question": "What does a scatterplot reveal about association?",
+    "topic": "correlation and regression",
+    "expected_terms": [
+      "correlation",
+      "regression",
+      "slope",
+      "intercept",
+      "residual",
+      "r-squared",
+      "association"
+    ],
+    "reference_answer": "Correlation describes the direction and strength of a linear association. Regression models a relationship to predict an outcome, with residuals measuring prediction errors."
+  },
+  {
+    "question": "How can an outlier influence a regression line?",
+    "topic": "correlation and regression",
+    "expected_terms": [
+      "correlation",
+      "regression",
+      "slope",
+      "intercept",
+      "residual",
+      "r-squared",
+      "association"
+    ],
+    "reference_answer": "Correlation describes the direction and strength of a linear association. Regression models a relationship to predict an outcome, with residuals measuring prediction errors."
+  },
+  {
+    "question": "What is the difference between positive and negative correlation?",
+    "topic": "correlation and regression",
+    "expected_terms": [
+      "correlation",
+      "regression",
+      "slope",
+      "intercept",
+      "residual",
+      "r-squared",
+      "association"
+    ],
+    "reference_answer": "Correlation describes the direction and strength of a linear association. Regression models a relationship to predict an outcome, with residuals measuring prediction errors."
+  },
+  {
+    "question": "When is extrapolation from a regression model risky?",
+    "topic": "correlation and regression",
+    "expected_terms": [
+      "correlation",
+      "regression",
+      "slope",
+      "intercept",
+      "residual",
+      "r-squared",
+      "association"
+    ],
+    "reference_answer": "Correlation describes the direction and strength of a linear association. Regression models a relationship to predict an outcome, with residuals measuring prediction errors."
+  },
+  {
+    "question": "What conditions define a binomial experiment?",
+    "topic": "binomial distribution",
+    "expected_terms": [
+      "binomial",
+      "success",
+      "failure",
+      "trials",
+      "probability",
+      "independent",
+      "expected value"
+    ],
+    "reference_answer": "A binomial model counts successes in a fixed number of independent trials, each with the same probability of success and two possible outcomes."
+  },
+  {
+    "question": "What are success and failure in a binomial model?",
+    "topic": "binomial distribution",
+    "expected_terms": [
+      "binomial",
+      "success",
+      "failure",
+      "trials",
+      "probability",
+      "independent",
+      "expected value"
+    ],
+    "reference_answer": "A binomial model counts successes in a fixed number of independent trials, each with the same probability of success and two possible outcomes."
+  },
+  {
+    "question": "Why must the number of trials be fixed?",
+    "topic": "binomial distribution",
+    "expected_terms": [
+      "binomial",
+      "success",
+      "failure",
+      "trials",
+      "probability",
+      "independent",
+      "expected value"
+    ],
+    "reference_answer": "A binomial model counts successes in a fixed number of independent trials, each with the same probability of success and two possible outcomes."
+  },
+  {
+    "question": "What does independence mean for binomial trials?",
+    "topic": "binomial distribution",
+    "expected_terms": [
+      "binomial",
+      "success",
+      "failure",
+      "trials",
+      "probability",
+      "independent",
+      "expected value"
+    ],
+    "reference_answer": "A binomial model counts successes in a fixed number of independent trials, each with the same probability of success and two possible outcomes."
+  },
+  {
+    "question": "What does the probability parameter represent?",
+    "topic": "binomial distribution",
+    "expected_terms": [
+      "binomial",
+      "success",
+      "failure",
+      "trials",
+      "probability",
+      "independent",
+      "expected value"
+    ],
+    "reference_answer": "A binomial model counts successes in a fixed number of independent trials, each with the same probability of success and two possible outcomes."
+  },
+  {
+    "question": "How do n and p affect a binomial distribution?",
+    "topic": "binomial distribution",
+    "expected_terms": [
+      "binomial",
+      "success",
+      "failure",
+      "trials",
+      "probability",
+      "independent",
+      "expected value"
+    ],
+    "reference_answer": "A binomial model counts successes in a fixed number of independent trials, each with the same probability of success and two possible outcomes."
+  },
+  {
+    "question": "What is the expected value of a binomial random variable?",
+    "topic": "binomial distribution",
+    "expected_terms": [
+      "binomial",
+      "success",
+      "failure",
+      "trials",
+      "probability",
+      "independent",
+      "expected value"
+    ],
+    "reference_answer": "A binomial model counts successes in a fixed number of independent trials, each with the same probability of success and two possible outcomes."
+  },
+  {
+    "question": "How is binomial variance calculated?",
+    "topic": "binomial distribution",
+    "expected_terms": [
+      "binomial",
+      "success",
+      "failure",
+      "trials",
+      "probability",
+      "independent",
+      "expected value"
+    ],
+    "reference_answer": "A binomial model counts successes in a fixed number of independent trials, each with the same probability of success and two possible outcomes."
+  },
+  {
+    "question": "When is a binomial model inappropriate?",
+    "topic": "binomial distribution",
+    "expected_terms": [
+      "binomial",
+      "success",
+      "failure",
+      "trials",
+      "probability",
+      "independent",
+      "expected value"
+    ],
+    "reference_answer": "A binomial model counts successes in a fixed number of independent trials, each with the same probability of success and two possible outcomes."
+  },
+  {
+    "question": "How can a binomial probability be computed?",
+    "topic": "binomial distribution",
+    "expected_terms": [
+      "binomial",
+      "success",
+      "failure",
+      "trials",
+      "probability",
+      "independent",
+      "expected value"
+    ],
+    "reference_answer": "A binomial model counts successes in a fixed number of independent trials, each with the same probability of success and two possible outcomes."
+  },
+  {
+    "question": "What is a sampling distribution?",
+    "topic": "sampling distributions",
+    "expected_terms": [
+      "sampling distribution",
+      "central limit theorem",
+      "sample mean",
+      "standard deviation",
+      "standard error",
+      "sample size"
+    ],
+    "reference_answer": "A sampling distribution describes a statistic across repeated samples. The central limit theorem explains why sample means become approximately normal under suitable conditions as sample size grows."
+  },
+  {
+    "question": "What does the central limit theorem explain?",
+    "topic": "sampling distributions",
+    "expected_terms": [
+      "sampling distribution",
+      "central limit theorem",
+      "sample mean",
+      "standard deviation",
+      "standard error",
+      "sample size"
+    ],
+    "reference_answer": "A sampling distribution describes a statistic across repeated samples. The central limit theorem explains why sample means become approximately normal under suitable conditions as sample size grows."
+  },
+  {
+    "question": "How does sample size affect the distribution of sample means?",
+    "topic": "sampling distributions",
+    "expected_terms": [
+      "sampling distribution",
+      "central limit theorem",
+      "sample mean",
+      "standard deviation",
+      "standard error",
+      "sample size"
+    ],
+    "reference_answer": "A sampling distribution describes a statistic across repeated samples. The central limit theorem explains why sample means become approximately normal under suitable conditions as sample size grows."
+  },
+  {
+    "question": "What is the standard error of the sample mean?",
+    "topic": "sampling distributions",
+    "expected_terms": [
+      "sampling distribution",
+      "central limit theorem",
+      "sample mean",
+      "standard deviation",
+      "standard error",
+      "sample size"
+    ],
+    "reference_answer": "A sampling distribution describes a statistic across repeated samples. The central limit theorem explains why sample means become approximately normal under suitable conditions as sample size grows."
+  },
+  {
+    "question": "How is a sampling distribution different from a population distribution?",
+    "topic": "sampling distributions",
+    "expected_terms": [
+      "sampling distribution",
+      "central limit theorem",
+      "sample mean",
+      "standard deviation",
+      "standard error",
+      "sample size"
+    ],
+    "reference_answer": "A sampling distribution describes a statistic across repeated samples. The central limit theorem explains why sample means become approximately normal under suitable conditions as sample size grows."
+  },
+  {
+    "question": "Why are repeated samples useful for understanding uncertainty?",
+    "topic": "sampling distributions",
+    "expected_terms": [
+      "sampling distribution",
+      "central limit theorem",
+      "sample mean",
+      "standard deviation",
+      "standard error",
+      "sample size"
+    ],
+    "reference_answer": "A sampling distribution describes a statistic across repeated samples. The central limit theorem explains why sample means become approximately normal under suitable conditions as sample size grows."
+  },
+  {
+    "question": "What happens to standard error as sample size increases?",
+    "topic": "sampling distributions",
+    "expected_terms": [
+      "sampling distribution",
+      "central limit theorem",
+      "sample mean",
+      "standard deviation",
+      "standard error",
+      "sample size"
+    ],
+    "reference_answer": "A sampling distribution describes a statistic across repeated samples. The central limit theorem explains why sample means become approximately normal under suitable conditions as sample size grows."
+  },
+  {
+    "question": "When can the sampling distribution of a mean be approximately normal?",
+    "topic": "sampling distributions",
+    "expected_terms": [
+      "sampling distribution",
+      "central limit theorem",
+      "sample mean",
+      "standard deviation",
+      "standard error",
+      "sample size"
+    ],
+    "reference_answer": "A sampling distribution describes a statistic across repeated samples. The central limit theorem explains why sample means become approximately normal under suitable conditions as sample size grows."
+  },
+  {
+    "question": "What does the center of a sampling distribution represent?",
+    "topic": "sampling distributions",
+    "expected_terms": [
+      "sampling distribution",
+      "central limit theorem",
+      "sample mean",
+      "standard deviation",
+      "standard error",
+      "sample size"
+    ],
+    "reference_answer": "A sampling distribution describes a statistic across repeated samples. The central limit theorem explains why sample means become approximately normal under suitable conditions as sample size grows."
+  },
+  {
+    "question": "How does the central limit theorem support inference?",
+    "topic": "sampling distributions",
+    "expected_terms": [
+      "sampling distribution",
+      "central limit theorem",
+      "sample mean",
+      "standard deviation",
+      "standard error",
+      "sample size"
+    ],
+    "reference_answer": "A sampling distribution describes a statistic across repeated samples. The central limit theorem explains why sample means become approximately normal under suitable conditions as sample size grows."
+  },
+  {
+    "question": "When is a chi-square test used?",
+    "topic": "chi-square and categorical data",
+    "expected_terms": [
+      "chi-square",
+      "categorical",
+      "observed",
+      "expected",
+      "independence",
+      "contingency table",
+      "degrees of freedom"
+    ],
+    "reference_answer": "Chi-square procedures compare observed categorical counts with expected counts. A test of independence assesses whether two categorical variables are associated."
+  },
+  {
+    "question": "What is the difference between observed and expected counts?",
+    "topic": "chi-square and categorical data",
+    "expected_terms": [
+      "chi-square",
+      "categorical",
+      "observed",
+      "expected",
+      "independence",
+      "contingency table",
+      "degrees of freedom"
+    ],
+    "reference_answer": "Chi-square procedures compare observed categorical counts with expected counts. A test of independence assesses whether two categorical variables are associated."
+  },
+  {
+    "question": "How does a chi-square goodness-of-fit test work?",
+    "topic": "chi-square and categorical data",
+    "expected_terms": [
+      "chi-square",
+      "categorical",
+      "observed",
+      "expected",
+      "independence",
+      "contingency table",
+      "degrees of freedom"
+    ],
+    "reference_answer": "Chi-square procedures compare observed categorical counts with expected counts. A test of independence assesses whether two categorical variables are associated."
+  },
+  {
+    "question": "What does a chi-square test of independence examine?",
+    "topic": "chi-square and categorical data",
+    "expected_terms": [
+      "chi-square",
+      "categorical",
+      "observed",
+      "expected",
+      "independence",
+      "contingency table",
+      "degrees of freedom"
+    ],
+    "reference_answer": "Chi-square procedures compare observed categorical counts with expected counts. A test of independence assesses whether two categorical variables are associated."
+  },
+  {
+    "question": "Why are categorical variables used in a contingency table?",
+    "topic": "chi-square and categorical data",
+    "expected_terms": [
+      "chi-square",
+      "categorical",
+      "observed",
+      "expected",
+      "independence",
+      "contingency table",
+      "degrees of freedom"
+    ],
+    "reference_answer": "Chi-square procedures compare observed categorical counts with expected counts. A test of independence assesses whether two categorical variables are associated."
+  },
+  {
+    "question": "How are degrees of freedom determined in a chi-square test?",
+    "topic": "chi-square and categorical data",
+    "expected_terms": [
+      "chi-square",
+      "categorical",
+      "observed",
+      "expected",
+      "independence",
+      "contingency table",
+      "degrees of freedom"
+    ],
+    "reference_answer": "Chi-square procedures compare observed categorical counts with expected counts. A test of independence assesses whether two categorical variables are associated."
+  },
+  {
+    "question": "What does a large chi-square statistic suggest?",
+    "topic": "chi-square and categorical data",
+    "expected_terms": [
+      "chi-square",
+      "categorical",
+      "observed",
+      "expected",
+      "independence",
+      "contingency table",
+      "degrees of freedom"
+    ],
+    "reference_answer": "Chi-square procedures compare observed categorical counts with expected counts. A test of independence assesses whether two categorical variables are associated."
+  },
+  {
+    "question": "Why should expected cell counts be checked?",
+    "topic": "chi-square and categorical data",
+    "expected_terms": [
+      "chi-square",
+      "categorical",
+      "observed",
+      "expected",
+      "independence",
+      "contingency table",
+      "degrees of freedom"
+    ],
+    "reference_answer": "Chi-square procedures compare observed categorical counts with expected counts. A test of independence assesses whether two categorical variables are associated."
+  },
+  {
+    "question": "How does the null hypothesis work in a chi-square test?",
+    "topic": "chi-square and categorical data",
+    "expected_terms": [
+      "chi-square",
+      "categorical",
+      "observed",
+      "expected",
+      "independence",
+      "contingency table",
+      "degrees of freedom"
+    ],
+    "reference_answer": "Chi-square procedures compare observed categorical counts with expected counts. A test of independence assesses whether two categorical variables are associated."
+  },
+  {
+    "question": "What does statistical independence mean for two categorical variables?",
+    "topic": "chi-square and categorical data",
+    "expected_terms": [
+      "chi-square",
+      "categorical",
+      "observed",
+      "expected",
+      "independence",
+      "contingency table",
+      "degrees of freedom"
+    ],
+    "reference_answer": "Chi-square procedures compare observed categorical counts with expected counts. A test of independence assesses whether two categorical variables are associated."
+  }
+]
